@@ -1,0 +1,5 @@
+# Agency social posts are not part of the website
+social/
+.claude/
+Thumbs.db
+.DS_Store
