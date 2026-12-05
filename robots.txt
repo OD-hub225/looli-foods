@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://loolifoods.com/sitemap.xml
+Sitemap: https://od-hub225.github.io/looli-foods/sitemap.xml
